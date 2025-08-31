@@ -51,3 +51,9 @@ inside `config -> config.json` write the code given below
     "dialect": "mysql"
   }
 }
+
+In `src` folder execute the following command 
+```
+npx sequelize init 
+```
+By executing this command you will automatically get the config.json , seeder folder and migration folder.
